@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CorreçãoAV.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Entry
+                x:Name="TemperaturaInicialEntry"
+                Placeholder="0"
+                SemanticProperties.Description="caixa de texto para digitar a temperatura"
+                SemanticProperties.HeadingLevel="Level1"
+                />
+            <Slider
+                x:Name="TemperaturaInicialSlider"
+                Minimum="-100"
+                Maximum="200"
+                Value="100"
+                ValueChanged="TemperaturaInicialSlider_ValueChanged"
+                />
+            <Image
+                x:Name="ClimaImage"
+                Source="ameno.png"
+                WidthRequest="300"
+                HeightRequest="200"
+                />
+            <Label
+                x:Name="TemperaturaConvertidaLabel"
+                Text="0"
+                FontSize="Header"
+                />
+            <HorizontalStackLayout
+                HorizontalOptions="Center"
+                Spacing="50">
+                
+                <Button
+                    x:Name="ConverteCelciusButtton"
+                    Text="C"
+                    Clicked="ConverteCelciusButtton_Clicked"
+                    WidthRequest="120"
+                    />
+                <Button
+                    x:Name="ConverteFahrenheitButton"
+                    Text="F"
+                    Clicked="ConverteFahrenheitButton_Clicked"
+                    WidthRequest="120"
+                    />
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
